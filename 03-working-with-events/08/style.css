@@ -1,0 +1,27 @@
+body {
+  font-family: sans-serif;
+  padding: 24px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 320px;
+}
+
+input {
+  padding: 8px;
+  font-size: 14px;
+}
+
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+#message {
+  color: red;
+  font-size: 14px;
+  min-height: 20px;
+}

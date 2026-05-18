@@ -1,0 +1,26 @@
+body {
+  font-family: sans-serif;
+  padding: 24px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 300px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+label {
+  font-weight: bold;
+}
+
+select {
+  padding: 8px;
+  font-size: 14px;
+}

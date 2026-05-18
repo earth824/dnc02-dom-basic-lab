@@ -1,0 +1,27 @@
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#count {
+  font-size: 32px;
+  font-weight: bold;
+  min-width: 48px;
+  text-align: center;
+}
+
+button {
+  padding: 10px 18px;
+  font-size: 20px;
+  cursor: pointer;
+}

@@ -1,0 +1,11 @@
+.btn {
+  padding: 8px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Helper class for Approach 2 */
+.btn-red {
+  background-color: red;
+  color: white;
+}
